@@ -1,0 +1,6 @@
+{
+  "appId": "com.popinho.game",
+  "appName": "Popinho",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
